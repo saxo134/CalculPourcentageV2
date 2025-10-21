@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculateur de Pourcentage</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <h1>Calculateur de Pourcentage</h1>
+
+        <!-- Section 1: Calculer le pourcentage de variation -->
+        <div class="card">
+            <h2>1. Trouver la variation en %</h2>
+            <p>Calcule le pourcentage d'augmentation ou de diminution entre deux valeurs.</p>
+            <div class="input-group">
+                <label for="valeurInitiale1">Valeur de départ :</label>
+                <input type="number" id="valeurInitiale1" placeholder="Ex: 80">
+            </div>
+            <div class="input-group">
+                <label for="valeurFinale1">Valeur d'arrivée :</label>
+                <input type="number" id="valeurFinale1" placeholder="Ex: 100">
+            </div>
+            <button onclick="calculerVariation()">Calculer</button>
+            <p id="resultat1" class="resultat"></p>
+        </div>
+
+        <!-- Section 2: Appliquer un pourcentage -->
+        <div class="card">
+            <h2>2. Appliquer un pourcentage</h2>
+            <p>Calcule la valeur finale après une augmentation ou une réduction.</p>
+            <div class="input-group">
+                <label for="valeurInitiale2">Valeur de départ :</label>
+                <input type="number" id="valeurInitiale2" placeholder="Ex: 150">
+            </div>
+            <div class="input-group">
+                <label for="pourcentage2">Pourcentage (%) :</label>
+                <input type="number" id="pourcentage2" placeholder="Ex: -20 pour une réduction">
+            </div>
+            <button onclick="appliquerPourcentage()">Calculer</button>
+            <p id="resultat2" class="resultat"></p>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
